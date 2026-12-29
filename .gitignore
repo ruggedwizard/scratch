@@ -1,2 +1,21 @@
-rssagg
-.env
+# Build output
+/rssagg
+*.exe
+*.out
+*.test
+*.prof
+
+# Environment
+.env*
+!.env.sample
+
+# Logs
+*.log
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
